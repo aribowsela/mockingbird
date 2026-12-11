@@ -1,0 +1,15 @@
+Third-party software included in Mockingbird
+============================================
+
+html2canvas 1.4.1 (vendor/html2canvas.min.js)
+  Copyright (c) 2022 Niklas von Hertzen
+  MIT License. https://html2canvas.hertzen.com
+
+Fonts (embedded in index.html), all from Google Fonts and licensed under the
+SIL Open Font License 1.1 (https://openfontlicense.org) unless noted:
+  Caveat, Courier Prime, EB Garamond, Figtree, Fraunces, Homemade Apple,
+  Libre Baskerville, Lora, Nanum Pen Script, Newsreader, Quicksand,
+  Reenie Beanie, Roboto (Apache License 2.0).
+
+The Mockingbird logo, name and artwork are not covered by the MIT license
+unless the owner says so.
